@@ -59,6 +59,7 @@ h6 {
 
 h1 {
   font-size: var(--h1-font-size);
+  color: var(--secondary-color);
   letter-spacing: -3px;
 }
 
@@ -512,8 +513,16 @@ strong {
   position: absolute;
   z-index: 22;
   top: 0;
-  width: 100%;
-  min-width: 550px;
+  right: 0;
+  left: 0;
+  width: min(100%, 450px);
+  max-width: 450px
+  ;
+  aspect-ratio: 1;
+  height: auto;
+  margin: auto;
+  border-radius: 50%;
+  object-fit: cover
 }
 
 .hero svg {
@@ -989,7 +998,7 @@ strong {
   }
 
   .hero-image {
-    min-width: 650px;
+    width: min(100%, 450px);
   }
   
   .hero-title,
@@ -1080,6 +1089,10 @@ strong {
   .hero-text {
     top: 0;
     margin-bottom: 120px;
+  }
+
+  .hero-image {
+    top: -100px;
   }
 
   .about-thumb {
@@ -1175,7 +1188,7 @@ strong {
   }
 
   .hero-image {
-    min-width: inherit;
+    width: min(100%, 450px);
   }
 }
 
