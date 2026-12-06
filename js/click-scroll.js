@@ -1,34 +1,69 @@
-var sectionArray = [1, 2, 3, 4, 5];
+$(function(){
+    var $navLinks = $('.navbar-nav .nav-item .click-scroll');
+    var $scrollLinks = $('.click-scroll');
+    var headerOffset = 0;
+    var isProgrammaticScroll = false;
+    var scrollRequestId = 0;
 
-$.each(sectionArray, function(index, value){
-          
-     $(document).scroll(function(){
-         var offsetSection = $('#' + 'section_' + value).offset().top - 90;
-         var docScroll = $(document).scrollTop();
-         var docScroll1 = docScroll + 1;
-         
-        
-         if ( docScroll1 >= offsetSection ){
-             $('.navbar-nav .nav-item .nav-link').removeClass('active');
-             $('.navbar-nav .nav-item .nav-link:link').addClass('inactive');  
-             $('.navbar-nav .nav-item .nav-link').eq(index).addClass('active');
-             $('.navbar-nav .nav-item .nav-link').eq(index).removeClass('inactive');
-         }
-         
-     });
-    
-    $('.click-scroll').eq(index).click(function(e){
-        var offsetClick = $('#' + 'section_' + value).offset().top - 90;
+    function setActiveLink($link) {
+        $navLinks.removeClass('active').addClass('inactive');
+        $link.addClass('active').removeClass('inactive');
+    }
+
+    $navLinks.addClass('inactive');
+    setActiveLink($navLinks.first());
+
+    $scrollLinks.on('click', function(e){
+        var target = document.getElementById(this.hash.slice(1));
+        var $link = $(this);
+
+        if (!target) {
+            return;
+        }
+
         e.preventDefault();
-        $('html, body').animate({
-            'scrollTop':offsetClick
-        }, 300)
-    });
-    
-});
+        var requestId = ++scrollRequestId;
+        isProgrammaticScroll = true;
+        if ($link.closest('.navbar-nav').length) {
+            setActiveLink($link);
+        }
+        $('html, body').stop(true).animate({
+            scrollTop: Math.max($(target).offset().top - headerOffset, 0)
+        }, 300).promise().done(function(){
+            if (requestId !== scrollRequestId) {
+                return;
+            }
 
-$(document).ready(function(){
-    $('.navbar-nav .nav-item .nav-link:link').addClass('inactive');    
-    $('.navbar-nav .nav-item .nav-link').eq(0).addClass('active');
-    $('.navbar-nav .nav-item .nav-link:link').eq(0).removeClass('inactive');
+            isProgrammaticScroll = false;
+            updateActiveLink();
+        });
+    });
+
+    function updateActiveLink() {
+        var scrollTop = $(window).scrollTop();
+        var scrollPosition = scrollTop + headerOffset;
+        var $activeLink = $navLinks.first();
+
+        if (scrollTop + $(window).height() >= $(document).height() - 1) {
+            setActiveLink($navLinks.last());
+            return;
+        }
+
+        $navLinks.each(function(){
+            var target = document.getElementById(this.hash.slice(1));
+
+            if (target && $(target).offset().top <= scrollPosition + 1) {
+                $activeLink = $(this);
+            }
+        });
+
+        setActiveLink($activeLink);
+    }
+
+    $(window).on('scroll', function(){
+        if (!isProgrammaticScroll) {
+            updateActiveLink();
+        }
+    });
+    updateActiveLink();
 });
