@@ -18,6 +18,16 @@ $(document).ready(function() {
         }
       }
     });
+
+    $('.popup-calendar').magnificPopup({
+      type: 'iframe',
+      removalDelay: 200,
+      mainClass: 'mfp-calendar-popup',
+      iframe: {
+        markup: '<div class="mfp-iframe-scaler"><button title="%title%" type="button" class="mfp-close">&times;</button><iframe class="mfp-iframe" title="Book a call with Hustava Research" frameborder="0" allowfullscreen></iframe></div>',
+        srcAction: 'iframe_src'
+      }
+    });
   };
   
   // Call the functions 

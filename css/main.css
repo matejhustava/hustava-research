@@ -34,6 +34,32 @@ body {
     font-family: var(--body-font-family); 
 }
 
+.mfp-calendar-popup .mfp-iframe-holder {
+  padding: 20px;
+}
+
+.mfp-calendar-popup .mfp-iframe-holder .mfp-content {
+  height: min(85vh, 850px);
+  max-width: 760px;
+}
+
+.mfp-calendar-popup .mfp-iframe-scaler {
+  height: 100%;
+  padding-top: 0;
+  border-radius: var(--border-radius-small);
+  background: var(--white-color);
+}
+
+.mfp-calendar-popup .mfp-iframe-scaler iframe {
+  border-radius: var(--border-radius-small);
+}
+
+.mfp-calendar-popup .mfp-iframe-scaler .mfp-close {
+  top: 0;
+  right: 0;
+  color: var(--dark-color);
+}
+
 
 /*---------------------------------------
   TYPOGRAPHY               
