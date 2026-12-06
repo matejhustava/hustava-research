@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Hustava crow</title>
+  <rect width="256" height="256" rx="36" fill="#ffffff"/>
+  <g transform="translate(-7.2 37) scale(0.65)">
+    <path fill="#000000" fill-rule="evenodd" d="M392 72 L312 24 L264 16 L224 48 L56 216 L24 264 L104 240 L216 200 L280 128 L320 96 Z M292 32 L304 44 L292 56 L280 44 Z"/>
+    <path fill="#3A3F47" d="M240 64 L88 208 L200 184 Z M392 72 L316 68 L320 96 Z"/>
+  </g>
+</svg>
