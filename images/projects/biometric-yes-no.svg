@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="title desc">
+  <title id="title">Biometric technology and customer choices</title>
+  <desc id="desc">A simple phone fingerprint scan with contrasting yes and no symbols.</desc>
+  <rect width="800" height="620" rx="28" fill="#eee5c6"/>
+  <circle cx="400" cy="310" r="222" fill="#e4d99f"/>
+  <rect x="294" y="82" width="212" height="456" rx="30" fill="#1c4e4b"/>
+  <rect x="304" y="92" width="192" height="436" rx="27" fill="#f8f4e8"/>
+  <rect x="365" y="106" width="70" height="7" rx="4" fill="#c9c7b4"/>
+  <circle cx="400" cy="312" r="88" fill="#e9dd92"/>
+  <g transform="translate(328 236) scale(.72)" fill="none" stroke="#1c4e4b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M51 187c-15-19-24-43-23-68 0-51 30-85 72-85s72 34 72 85c1 29-9 52-28 69"/>
+    <path d="M64 190c-14-20-21-41-20-63 0-41 22-73 56-73s56 32 56 73c1 24-9 44-26 59"/>
+    <path d="M78 194c-14-20-19-41-18-59 0-32 17-60 40-60s40 28 40 60c1 21-7 40-23 54"/>
+    <path d="M100 96c-13 0-20 13-20 29 0 17 8 26 20 26s20-9 20-22c0-10-5-16-13-16-7 0-11 5-11 12"/>
+  </g>
+  <circle cx="218" cy="261" r="35" fill="#fffaf0"/>
+  <path d="m201 261 12 12 23-26" fill="none" stroke="#53745b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="582" cy="370" r="35" fill="#fffaf0"/>
+  <path d="m568 356 28 28m0-28-28 28" fill="none" stroke="#b36d52" stroke-width="8" stroke-linecap="round"/>
+</svg>

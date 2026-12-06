@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="title desc">
+  <title id="title">Sustainable fashion and thoughtful shopping</title>
+  <desc id="desc">A simple green garment on a wooden hanger beside a small leaf.</desc>
+  <rect width="800" height="620" rx="28" fill="#eee5d7"/>
+  <circle cx="400" cy="310" r="228" fill="#e0ddbd"/>
+  <path d="M400 104c-25 0-40 16-40 34 0 15 11 26 26 26 12 0 21-8 21-18 0-7-5-12-11-12" fill="none" stroke="#755e43" stroke-width="9" stroke-linecap="round"/>
+  <path d="m400 164-173 70 173 51 173-51z" fill="#fffaf0" stroke="#755e43" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M344 181c-13 9-22 22-27 40l-77 48 25 38 86-27 49-43 49 43 86 27 25-38-77-48c-5-18-14-31-27-40l-56 22z" fill="#66836b"/>
+  <path d="M354 185c12 21 28 31 46 31s34-10 46-31" fill="none" stroke="#dce2c9" stroke-width="5"/>
+  <path d="M400 216v138" fill="none" stroke="#56735c" stroke-width="3" opacity=".55"/>
+  <path d="M605 435c0-42 20-79 58-112" fill="none" stroke="#66836b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M629 385c-31 2-47-14-43-39 27-9 46 4 43 39zm30-35c-5-28 8-46 34-50 13 27 1 45-34 50z" fill="#789277"/>
+</svg>
