@@ -150,6 +150,11 @@ p {
   height: auto;
 }
 
+iframe[src*="calendar.google.com"] {
+  background: #fff !important;
+  opacity: 1 !important;
+}
+
 /*---------------------------------------
   AVATAR IMAGE               
 -----------------------------------------*/
@@ -888,6 +893,99 @@ p {
   background: var(--section-bg-color);
 }
 
+.contact-section .section-title-wrap {
+  width: fit-content;
+  margin-right: auto;
+  margin-left: auto;
+  background: var(--secondary-color);
+  border-radius: var(--border-radius-large);
+  padding: 14px 30px;
+}
+
+.contact-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  text-align: left;
+}
+
+.contact-action {
+  min-height: 174px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  background: var(--white-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-medium);
+  padding: 24px;
+  color: var(--dark-color);
+  box-shadow: 0 8px 28px rgba(20, 20, 20, 0.06);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+a.contact-action:hover {
+  transform: translateY(-4px);
+  border-color: var(--secondary-color);
+  box-shadow: 0 14px 34px rgba(20, 20, 20, 0.12);
+  color: var(--dark-color);
+}
+
+.contact-action:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 4px;
+}
+
+.contact-action-icon {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: var(--secondary-color);
+  color: var(--white-color);
+  font-size: 18px;
+}
+
+.contact-action-content {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-right: 22px;
+}
+
+.contact-action-content strong {
+  margin-bottom: 4px;
+  font-size: 18px;
+}
+
+.contact-action-content span {
+  color: var(--p-color);
+  font-size: var(--copyright-font-size);
+  overflow-wrap: anywhere;
+}
+
+.contact-action-arrow {
+  position: absolute;
+  right: 24px;
+  top: 32px;
+  color: var(--secondary-color);
+  font-size: 18px;
+}
+
+.contact-action-calendar {
+  border-color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.contact-action-calendar:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(20, 20, 20, 0.12);
+}
+
 .contact-info {
   background: var(--white-color);
   border-top-right-radius: var(--border-radius-small);
@@ -1121,6 +1219,14 @@ p {
 }
 
 @media screen and (max-width: 991px) {
+  .contact-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-action {
+    min-height: 140px;
+  }
+
   h1 {
     font-size: 48px;
   }
@@ -1309,4 +1415,3 @@ p {
     width: min(100%, 450px);
   }
 }
-
