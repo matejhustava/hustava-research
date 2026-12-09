@@ -876,19 +876,27 @@ iframe[src*="calendar.google.com"] {
   transition: all ease 0.5s;
 }
 
+.projects-card {
+  display: block;
+  width: 100%;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
 .projects-thumb:hover {
   border-color: var(--secondary-color);
 }
 
-.projects-thumb:hover .projects-image,
-.projects-thumb:focus .projects-image {
-  transform: rotate(0) translateY(0);
+.projects-card:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 4px;
 }
 
-.projects-thumb .popup-image {
-  display: block;
-  width: 100%;
-  height: 100%;
+.projects-thumb:hover .projects-image,
+.projects-card:focus-visible .projects-image {
+  transform: rotate(0) translateY(0);
 }
 
 .projects-image {
@@ -909,6 +917,143 @@ iframe[src*="calendar.google.com"] {
   color: var(--secondary-color);
   text-transform: uppercase;
   margin-bottom: 5px;
+}
+
+.projects-card-hint {
+  display: block;
+  margin-top: 20px;
+  color: var(--secondary-color);
+  font-size: var(--copyright-font-size);
+  font-weight: var(--font-weight-bold);
+}
+
+.project-dialog {
+  width: min(850px, calc(100% - 40px));
+  max-width: none;
+  max-height: min(85vh, 850px);
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  border-radius: var(--border-radius-medium);
+  color: var(--p-color);
+  background: var(--white-color);
+  box-shadow: 0 20px 70px rgb(0 0 0 / 25%);
+}
+
+.project-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+.project-dialog-content {
+  position: relative;
+  padding: clamp(32px, 6vw, 64px);
+}
+
+.project-dialog-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  color: var(--secondary-color);
+  background: var(--section-bg-color);
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.project-dialog-close:focus-visible,
+.project-dialog-meta a:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 3px;
+}
+
+.project-dialog-title {
+  margin: 8px 48px 20px 0;
+  font-size: clamp(28px, 5vw, 42px);
+}
+
+.project-dialog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: var(--copyright-font-size);
+}
+
+.project-dialog-meta a {
+  color: var(--secondary-color);
+  font-weight: var(--font-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.project-dialog-meta a:hover {
+  color: var(--dark-color);
+}
+
+.project-authors {
+  margin-top: 20px;
+  font-size: var(--copyright-font-size);
+}
+
+.project-authors summary {
+  width: fit-content;
+  color: var(--secondary-color);
+  font-weight: var(--font-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.project-authors summary:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 3px;
+}
+
+.project-authors p {
+  margin: 8px 0 0;
+  line-height: 1.6;
+}
+
+.project-dialog-summary {
+  padding-top: 24px;
+}
+
+.project-dialog-summary h3 {
+  margin-bottom: 12px;
+  font-size: var(--h5-font-size);
+}
+
+.project-dialog-summary p {
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+
+@media screen and (max-width: 575px) {
+  .project-dialog {
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .project-dialog-content {
+    min-height: 100%;
+    padding: 76px 24px 32px;
+  }
+
+  .project-dialog-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
 }
 
 

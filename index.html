@@ -408,50 +408,65 @@
                         <div class="clearfix"></div>
 
                         <div class="col-lg-4 col-md-6 col-12">
-                            <div class="projects-thumb">
+                            <button class="projects-thumb projects-card" type="button" data-project-id="biometric-yes-no" aria-haspopup="dialog">
                                 <div class="projects-info">
                                     <small class="projects-tag">Research</small>
 
                                     <h3 class="projects-title">Biometric Technology: Where Customers Say Yes, and Where They Say No</h3>
                                 </div>
 
-                                <a href="images/projects/biometric-yes-no.svg" class="popup-image">
-                                    <img src="images/projects/biometric-yes-no.svg" class="projects-image img-fluid" alt="Fingerprint scan with yes and no customer response cards">
-                                </a>
-                            </div>
+                                <img src="images/projects/biometric-yes-no.svg" class="projects-image img-fluid" alt="Fingerprint scan with yes and no customer response cards">
+                            </button>
                         </div>
 
                         <div class="col-lg-4 col-md-6 col-12">
-                            <div class="projects-thumb">
+                            <button class="projects-thumb projects-card" type="button" data-project-id="biometric-pros-cons" aria-haspopup="dialog">
                                 <div class="projects-info">
                                     <small class="projects-tag">Research</small>
 
                                     <h3 class="projects-title">Biometric Technology: Pros and Cons Through the Customer's Eyes</h3>
                                 </div>
 
-                                <a href="images/projects/biometric-customer-pros-cons.svg" class="popup-image">
-                                    <img src="images/projects/biometric-customer-pros-cons.svg" class="projects-image img-fluid" alt="Customer weighing biometric convenience against privacy">
-                                </a>
-                            </div>
+                                <img src="images/projects/biometric-customer-pros-cons.svg" class="projects-image img-fluid" alt="Customer weighing biometric convenience against privacy">
+                            </button>
                         </div>
 
                         <div class="col-lg-4 col-md-6 col-12">
-                            <div class="projects-thumb">
+                            <button class="projects-thumb projects-card" type="button" data-project-id="sustainable-fashion" aria-haspopup="dialog">
                                 <div class="projects-info">
                                     <small class="projects-tag">Research</small>
 
                                     <h3 class="projects-title">Sustainable Clothing: Who Buys Sustainable Fashion and Why?</h3>
                                 </div>
 
-                                <a href="images/projects/sustainable-fashion.svg" class="popup-image">
-                                    <img src="images/projects/sustainable-fashion.svg" class="projects-image img-fluid" alt="Sustainable clothing on a hanger with a leafy garment tag">
-                                </a>
-                            </div>
+                                <img src="images/projects/sustainable-fashion.svg" class="projects-image img-fluid" alt="Sustainable clothing on a hanger with a leafy garment tag">
+                            </button>
                         </div>
 
                     </div>
                 </div>
             </section>
+
+            <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+                <div class="project-dialog-content">
+                    <button class="project-dialog-close" type="button" aria-label="Close project details">&times;</button>
+                    <small class="projects-tag">Research project</small>
+                    <h2 class="project-dialog-title" id="project-dialog-title"></h2>
+                    <div class="project-dialog-meta">
+                        <span id="project-dialog-reading-time"></span>
+                        <a id="project-dialog-paper-link" target="_blank" rel="noopener noreferrer" hidden>Read the original paper</a>
+                        <span id="project-dialog-paper-placeholder">Original paper link coming soon</span>
+                    </div>
+                    <details class="project-authors">
+                        <summary>Authors</summary>
+                        <p id="project-dialog-authors"></p>
+                    </details>
+                    <div class="project-dialog-summary">
+                        <h3>Draft summary</h3>
+                        <p id="project-dialog-summary"></p>
+                    </div>
+                </div>
+            </dialog>
 
             <section class="contact section-padding contact-section" id="section_6">
                     <div class="container">
