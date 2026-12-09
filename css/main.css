@@ -817,9 +817,14 @@ iframe[src*="calendar.google.com"] {
 }
 
 .services-icon {
+  color: var(--secondary-color);
   font-size: 90px;
   position: relative;
   bottom: 15px;
+}
+
+.services-thumb:hover .services-icon {
+  color: var(--primary-color);
 }
 
 .services-thumb:hover .services-price-wrap {
