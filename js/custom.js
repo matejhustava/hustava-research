@@ -101,7 +101,7 @@
         },
         'biometric-pros-cons': {
           paperUrl: 'https://czasopisma.uksw.edu.pl/index.php/seb/article/view/14196',
-          authors: ['Barbora Baďurová', 'Marta Húšťava Šipulová'],
+          authors: ['Barbora Badurova', 'Marta Hustava Sipulova'],
           summary: 'This draft overview looks at biometric technology from a customer perspective, balancing potential benefits such as speed and ease of use with questions around privacy, security, and control over personal data. The final summary will be updated with the paper’s methods and findings.'
         },
         'sustainable-fashion': {
