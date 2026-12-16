@@ -955,9 +955,11 @@ iframe[src*="calendar.google.com"] {
 }
 
 .project-dialog-close {
-  position: absolute;
+  position: sticky;
   top: 16px;
-  right: 20px;
+  z-index: 1;
+  display: block;
+  margin: calc(16px - clamp(32px, 6vw, 64px)) 0 -44px auto;
   width: 44px;
   height: 44px;
   border: 0;
@@ -1029,6 +1031,7 @@ iframe[src*="calendar.google.com"] {
 }
 
 .project-dialog-summary h3 {
+  margin-top: 24px;
   margin-bottom: 12px;
   font-size: var(--h5-font-size);
 }
@@ -1036,6 +1039,90 @@ iframe[src*="calendar.google.com"] {
 .project-dialog-summary p {
   margin-bottom: 0;
   line-height: 1.8;
+}
+
+.project-dialog-summary ul {
+  margin: 0 0 20px;
+  padding-left: 1.25rem;
+  line-height: 1.8;
+}
+
+.project-dialog-summary li + li {
+  margin-top: 8px;
+}
+
+.project-dialog-source {
+  margin: 32px 0 0;
+  padding: 24px 0 16px;
+  border-top: 1px solid var(--border-color);
+  font-size: var(--copyright-font-size);
+  overflow-wrap: anywhere;
+}
+
+.project-dialog-contact {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.project-dialog-contact h3 {
+  margin-bottom: 20px;
+  font-size: var(--h5-font-size);
+}
+
+.project-dialog-form {
+  display: grid;
+  gap: 10px;
+}
+
+.project-dialog-form[hidden] {
+  display: none;
+}
+
+.project-dialog-form label {
+  margin-top: 8px;
+  font-weight: var(--font-weight-bold);
+}
+
+.project-dialog-form input:not([name="_gotcha"]),
+.project-dialog-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-small);
+  color: var(--p-color);
+  background: var(--white-color);
+}
+
+.project-dialog-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.project-dialog-form input:focus,
+.project-dialog-form textarea:focus {
+  border-color: var(--secondary-color);
+  outline: 2px solid color-mix(in srgb, var(--secondary-color) 25%, transparent);
+}
+
+.project-dialog-form button,
+.project-dialog-cta {
+  justify-self: start;
+  margin-top: 12px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: var(--border-radius-small);
+  color: var(--white-color);
+  background: var(--secondary-color);
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+}
+
+.project-dialog-form button:hover,
+.project-dialog-form button:focus-visible,
+.project-dialog-cta:hover,
+.project-dialog-cta:focus-visible {
+  background: var(--dark-color);
 }
 
 @media screen and (max-width: 575px) {
@@ -1052,6 +1139,10 @@ iframe[src*="calendar.google.com"] {
   .project-dialog-content {
     min-height: 100%;
     padding: 76px 24px 32px;
+  }
+
+  .project-dialog-close {
+    margin-top: -60px;
   }
 
   .project-dialog-meta {

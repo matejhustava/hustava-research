@@ -433,7 +433,7 @@
                                 <div class="projects-info">
                                     <small class="projects-tag">Research</small>
 
-                                    <h3 class="projects-title">Biometric Technology: Pros and Cons Through the Consumer's Eyes</h3>
+                                    <h3 class="projects-title">Biometric Technology: Customers Want Convenience, and Fear It Won't Work</h3>
                                 </div>
 
                                 <img src="images/projects/biometric-customer-pros-cons.svg" class="projects-image img-fluid" alt="Consumer weighing biometric convenience against privacy">
@@ -471,9 +471,27 @@
                         <p id="project-dialog-authors"></p>
                     </details>
                     <div class="project-dialog-summary">
-                        <h3>Draft summary</h3>
-                        <p id="project-dialog-summary"></p>
+                        <h3>Research summary</h3>
+                        <div id="project-dialog-summary"></div>
                     </div>
+                    <section class="project-dialog-contact" aria-labelledby="project-dialog-contact-title">
+                        <h3 id="project-dialog-contact-title">Tell me about your project.</h3>
+                        <button class="project-dialog-cta" id="project-dialog-cta" type="button">Discuss your project</button>
+                        <form action="https://forms.formward.eu/f/your-form-id" method="POST" class="project-dialog-form" id="project-dialog-form" hidden>
+                            <label for="project-name">Name *</label>
+                            <input type="text" name="name" id="project-name" required>
+                            <label for="project-company">Company name *</label>
+                            <input type="text" name="company_name" id="project-company" required>
+                            <label for="project-email">Email *</label>
+                            <input type="email" name="email" id="project-email" required>
+                            <label for="project-role">Your role</label>
+                            <input type="text" name="your_role" id="project-role">
+                            <label for="project-message">What would you like to find out? *</label>
+                            <textarea name="message" id="project-message" required></textarea>
+                            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+                            <button type="submit">Send</button>
+                        </form>
+                    </section>
                 </div>
             </dialog>
 
