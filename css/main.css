@@ -1059,6 +1059,35 @@ iframe[src*="calendar.google.com"] {
   overflow-wrap: anywhere;
 }
 
+.project-dialog-note {
+  margin: 4px 0 16px;
+}
+
+.project-dialog-note summary {
+  width: fit-content;
+  color: var(--secondary-color);
+  font-size: 1.25rem;
+  line-height: 1;
+  list-style: none;
+  cursor: pointer;
+}
+
+.project-dialog-note summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-dialog-note summary:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.project-dialog-note p {
+  margin: 8px 0 0;
+  font-size: var(--copyright-font-size);
+  line-height: 1.6;
+}
+
 .project-dialog-contact {
   margin-top: 32px;
   padding-top: 24px;
@@ -1118,6 +1147,32 @@ iframe[src*="calendar.google.com"] {
   cursor: pointer;
 }
 
+.project-dialog-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.project-dialog-form-actions button {
+  flex: 0 0 auto;
+  margin-top: 0;
+}
+
+.project-dialog-privacy {
+  max-width: 62%;
+  text-align: right;
+  line-height: 1.5;
+}
+
+.project-dialog-privacy a {
+  color: var(--secondary-color);
+  font-weight: var(--font-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .project-dialog-form button:hover,
 .project-dialog-form button:focus-visible,
 .project-dialog-cta:hover,
@@ -1148,6 +1203,16 @@ iframe[src*="calendar.google.com"] {
   .project-dialog-meta {
     flex-direction: column;
     gap: 8px;
+  }
+
+  .project-dialog-form-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-dialog-privacy {
+    max-width: none;
+    text-align: left;
   }
 
 }

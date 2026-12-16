@@ -154,7 +154,7 @@
           if (previousSource) {
             previousSource.remove();
           }
-          summary.innerHTML = project.summary;
+          summary.innerHTML = project.summary.replace(/<p><em>Selected findings from an extensive study of consumer behavior\.<\/em><\/p>/, '');
           var source = summary.querySelector('.project-dialog-source');
           if (source) {
             contactSection.after(source);

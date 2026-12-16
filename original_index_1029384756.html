@@ -474,6 +474,10 @@
                         <h3>Research summary</h3>
                         <div id="project-dialog-summary"></div>
                     </div>
+                    <details class="project-dialog-note">
+                        <summary aria-label="Show note about selected findings"><i class="bi bi-star" aria-hidden="true"></i></summary>
+                        <p>Selected findings from an extensive study of consumer behavior.</p>
+                    </details>
                     <section class="project-dialog-contact" aria-labelledby="project-dialog-contact-title">
                         <h3 id="project-dialog-contact-title">Tell me about your project.</h3>
                         <button class="project-dialog-cta" id="project-dialog-cta" type="button">Discuss your project</button>
@@ -489,7 +493,10 @@
                             <label for="project-message">What would you like to find out? *</label>
                             <textarea name="message" id="project-message" required></textarea>
                             <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-                            <button type="submit">Send</button>
+                            <div class="project-dialog-form-actions">
+                                <button type="submit">Send</button>
+                                <small class="project-dialog-privacy">I'll use your details only to respond to your inquiry. <a href="#">Privacy policy</a></small>
+                            </div>
                         </form>
                     </section>
                 </div>
