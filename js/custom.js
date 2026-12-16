@@ -127,6 +127,9 @@
       var contactButton = document.getElementById('project-dialog-cta');
       var contactForm = document.getElementById('project-dialog-form');
       var contactSection = dialog.querySelector('.project-dialog-contact');
+      var contactStatus = document.getElementById('project-dialog-form-status');
+      var thankYou = document.getElementById('project-dialog-thank-you');
+      var contactHeading = contactSection.querySelector('h3');
       var previouslyFocused;
 
       contactButton.addEventListener('click', function(){
@@ -135,6 +138,43 @@
         var firstField = contactForm.querySelector('input[name="name"]');
         firstField.focus({ preventScroll: true });
         contactSection.querySelector('h3').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      contactForm.addEventListener('submit', async function(event){
+        event.preventDefault();
+        var submitButton = contactForm.querySelector('button[type="submit"]');
+        submitButton.disabled = true;
+        contactStatus.hidden = false;
+        contactStatus.textContent = 'Sending…';
+
+        try {
+          var response = await fetch(contactForm.action, {
+            method: 'POST',
+            headers: { Accept: 'application/json' },
+            body: new FormData(contactForm)
+          });
+          var result = await response.json();
+
+          if (response.ok && result.ok) {
+            contactForm.reset();
+            contactForm.hidden = true;
+            contactButton.hidden = true;
+            contactStatus.hidden = true;
+            thankYou.hidden = false;
+            contactHeading.hidden = true;
+            thankYou.querySelector('h3').focus();
+          } else if (response.status === 429) {
+            contactStatus.textContent = 'Too many messages were sent. Please wait a moment and try again.';
+          } else if (response.status === 422 && result.error === 'consent_required') {
+            contactStatus.textContent = 'Please provide the required consent and try again.';
+          } else {
+            contactStatus.textContent = 'We could not send your message. Please try again later.';
+          }
+        } catch (error) {
+          contactStatus.textContent = 'We could not send your message. Please check your connection and try again.';
+        } finally {
+          submitButton.disabled = false;
+        }
       });
 
       document.querySelectorAll('.projects-card').forEach(function(card){
@@ -163,6 +203,10 @@
           paperPlaceholder.hidden = Boolean(project.paperUrl);
           contactButton.hidden = false;
           contactForm.hidden = true;
+          contactStatus.hidden = true;
+          contactStatus.textContent = '';
+          thankYou.hidden = true;
+          contactHeading.hidden = false;
           if (project.paperUrl) {
             paperLink.href = project.paperUrl;
           } else {

@@ -1108,6 +1108,36 @@ iframe[src*="calendar.google.com"] {
   display: none;
 }
 
+.project-dialog-form-status {
+  margin: 16px 0 0;
+  padding: 14px 16px;
+  border-radius: var(--border-radius-small);
+  background: var(--section-bg-color);
+  line-height: 1.6;
+}
+
+.project-dialog-thank-you {
+  padding: 24px 0 8px;
+  text-align: center;
+}
+
+.project-dialog-thank-you img {
+  display: block;
+  width: min(180px, 55%);
+  height: auto;
+  margin: 0 auto 20px;
+}
+
+.project-dialog-thank-you h3 {
+  margin-bottom: 16px;
+  font-size: clamp(24px, 4vw, 32px);
+}
+
+.project-dialog-thank-you p {
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+
 .project-dialog-form label {
   margin-top: 8px;
   font-weight: var(--font-weight-bold);
@@ -1178,6 +1208,11 @@ iframe[src*="calendar.google.com"] {
 .project-dialog-cta:hover,
 .project-dialog-cta:focus-visible {
   background: var(--dark-color);
+}
+
+.project-dialog-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
 }
 
 @media screen and (max-width: 575px) {
