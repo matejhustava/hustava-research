@@ -97,17 +97,17 @@
         'biometric-yes-no': {
           paperUrl: 'https://econjournals.com/index.php/irmm/article/view/18817',
           authors: ['Marta Hustava Sipulova', 'Janka Taborecka', 'Henrieta Valova'],
-          summary: 'This draft overview explores the situations in which customers may welcome biometric technology, alongside the concerns that can make them hesitate. It considers how convenience, trust, privacy, and the context of use can shape acceptance. The final summary will be updated with the paper’s methods and findings.'
+          summary: 'c'
         },
         'biometric-pros-cons': {
           paperUrl: 'https://czasopisma.uksw.edu.pl/index.php/seb/article/view/14196',
           authors: ['Barbora Badurova', 'Marta Hustava Sipulova'],
-          summary: 'This draft overview looks at biometric technology from a customer perspective, balancing potential benefits such as speed and ease of use with questions around privacy, security, and control over personal data. The final summary will be updated with the paper’s methods and findings.'
+          summary: 'kokos'
         },
         'sustainable-fashion': {
           paperUrl: 'https://www.economics-sociology.eu/?1084,en_consumers-preferences-for-clothing-purchases-in-the-context-of-the-circular-economy-principles',
           authors: ['Simona Bartosova', 'Zlatica Fulajtarova', 'Zdenka Musova', 'Marta Hustava Sipulova', 'Gabriela Pajtinkova Bartakova'],
-          summary: 'This draft overview considers the motivations and barriers that may influence people’s choices around sustainable clothing. It introduces questions about values, perceived quality, price, and everyday shopping habits. The final summary will be updated with the paper’s methods and findings.'
+          summary: 'Do people who care about the environment actually buy more sustainable clothing? In late 2022, we surveyed 743 adults in Slovakia (aged 18–65) about their attitudes toward the environment and how they buy and dispose of clothes.'
         }
       };
       var dialog = document.getElementById('project-dialog');

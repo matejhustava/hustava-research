@@ -1,0 +1,122 @@
+.cookie-consent-banner {
+  position: fixed;
+  z-index: 1100;
+  left: 50%;
+  bottom: 16px;
+  width: min(920px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  transform: translateX(-50%);
+  border: 1px solid #dfe5e1;
+  border-radius: 12px;
+  color: #424a48;
+  background: #fff;
+  box-shadow: 0 8px 32px rgb(0 0 0 / 18%);
+}
+
+.cookie-consent-banner[hidden] {
+  display: none;
+}
+
+.cookie-consent-content {
+  padding: 14px 18px;
+}
+
+.cookie-consent-content h2 {
+  margin: 0 0 6px;
+  color: #1c4e4b;
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+.cookie-consent-content p {
+  margin: 0 0 6px;
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.cookie-consent-content code {
+  color: #1c4e4b;
+}
+
+.cookie-consent-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  align-items: baseline;
+  margin-bottom: 0 !important;
+  font-size: 12px !important;
+}
+
+.cookie-consent-links a {
+  color: #1c4e4b;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.cookie-consent-contact {
+  flex-basis: auto;
+}
+
+.cookie-consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.cookie-consent-choice,
+.cookie-consent-dismiss,
+.cookie-settings-button {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #1c4e4b;
+  border-radius: 999px;
+  color: #1c4e4b;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cookie-consent-choice {
+  flex: 0 1 auto;
+}
+
+.cookie-consent-dismiss {
+  flex: 0 1 auto;
+  border-color: transparent;
+  color: #687675;
+}
+
+.cookie-consent-choice:hover,
+.cookie-settings-button:hover {
+  color: #fff;
+  background: #1c4e4b;
+}
+
+.cookie-consent-choice:focus-visible,
+.cookie-consent-dismiss:focus-visible,
+.cookie-settings-button:focus-visible,
+.cookie-consent-links a:focus-visible {
+  outline: 3px solid #8a9d57;
+  outline-offset: 3px;
+}
+
+.cookie-settings-button {
+  font-size: 13px;
+}
+
+@media (max-width: 420px) {
+  .cookie-consent-actions {
+    flex-direction: column;
+  }
+
+  .cookie-consent-choice,
+  .cookie-consent-dismiss {
+    width: 100%;
+  }
+}

@@ -1287,6 +1287,25 @@ a.contact-action:hover {
   text-transform: uppercase;
 }
 
+.site-footer .copyright-text-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-footer .copyright-text-wrap p {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.site-footer .copyright-text {
+  border-right: 0;
+  padding-right: 0;
+  margin-right: 0;
+}
+
 .copyright-text-wrap p,
 .copyright-text {
   font-size: var(--copyright-font-size);
